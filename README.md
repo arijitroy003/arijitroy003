@@ -81,11 +81,11 @@ Small, public experiments where I explore agent interfaces, developer tooling, d
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity starts -->
+- Pushed commits to [**arijitroy003/UnifAI**](https://github.com/arijitroy003/UnifAI) · `2026-11-30`
+- Pushed commits to [**arijitroy003/agent-inbox**](https://github.com/arijitroy003/agent-inbox) · `2026-11-30`
+- Worked on a pull request in [**RedHatOfficial/creative**](https://github.com/RedHatOfficial/creative) · `2026-07-23`
 - Pushed commits to [**arijitroy003/turbonomic-companion-operator**](https://github.com/arijitroy003/turbonomic-companion-operator) · `2026-11-13`
 - Pushed commits to [**arijitroy003/spark**](https://github.com/arijitroy003/spark) · `2026-11-13`
-- Pushed commits to [**arijitroy003/ansible-redhat\_cloudforms**](https://github.com/arijitroy003/ansible-redhat_cloudforms) · `2026-11-13`
-- Pushed commits to [**arijitroy003/creative**](https://github.com/arijitroy003/creative) · `2026-11-13`
-- Pushed commits to [**arijitroy003/ansible-role-red\_hat\_utility\_modules**](https://github.com/arijitroy003/ansible-role-red_hat_utility_modules) · `2026-11-13`
 <!-- activity ends -->
 
 </details>
