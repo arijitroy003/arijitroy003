@@ -81,11 +81,11 @@ Small, public experiments where I explore agent interfaces, developer tooling, d
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity starts -->
-- Pushed commits to [**arijitroy003/UnifAI**](https://github.com/arijitroy003/UnifAI) · `2026-11-30`
-- Pushed commits to [**arijitroy003/agent-inbox**](https://github.com/arijitroy003/agent-inbox) · `2026-11-30`
-- Worked on a pull request in [**RedHatOfficial/creative**](https://github.com/RedHatOfficial/creative) · `2026-07-23`
-- Pushed commits to [**arijitroy003/turbonomic-companion-operator**](https://github.com/arijitroy003/turbonomic-companion-operator) · `2026-11-13`
-- Pushed commits to [**arijitroy003/spark**](https://github.com/arijitroy003/spark) · `2026-11-13`
+- Worked on a pull request in [**neuralmagic/vllm-vcr**](https://github.com/neuralmagic/vllm-vcr) · `2026-12-01`
+- Worked on a pull request in [**neuralmagic/trending\_benchmarks**](https://github.com/neuralmagic/trending_benchmarks) · `2026-12-01`
+- Worked on a pull request in [**neuralmagic/research**](https://github.com/neuralmagic/research) · `2026-12-01`
+- Worked on a pull request in [**neuralmagic/relay-testbed**](https://github.com/neuralmagic/relay-testbed) · `2026-12-01`
+- Created a repository, branch, or tag in [**arijitroy003/px0-agents**](https://github.com/arijitroy003/px0-agents) · `2026-12-01`
 <!-- activity ends -->
 
 </details>
