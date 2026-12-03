@@ -42,17 +42,17 @@ Cloud-native control planes and developer workflows built with Python, Go, Kuber
 I contribute correctness fixes, security hardening, CI improvements, typing support, tests, and documentation across the data and AI ecosystem.
 
 <!-- open-source starts -->
-**65 merged upstream pull requests** across **30 repositories**, including the DuckDB, vLLM, dbt Labs, Red Hat, llm-d, Apache, and LangChain communities.
+**66 merged upstream pull requests** across **30 repositories**, including the DuckDB, vLLM, dbt Labs, Red Hat, Apache, llm-d, and LangChain communities.
 
 <details>
 <summary><strong>Latest merged upstream pull requests</strong></summary>
 
+- [**apache/superset #46768**](https://github.com/apache/superset/pull/46768) — refactor\(hooks\): inline use-event-callback implementation · `2026-12-02`
 - [**vllm-project/llm-compressor #2957**](https://github.com/vllm-project/llm-compressor/pull/2957) — Add logging to silently swallowed exceptions in ModifierFactory · `2026-10-29`
 - [**duckdb/ducklake #1325**](https://github.com/duckdb/ducklake/pull/1325) — Fix incorrect error messages and remove dead code · `2026-10-19`
 - [**vllm-project/llm-compressor #2960**](https://github.com/vllm-project/llm-compressor/pull/2960) — \[Typing\] Modernize type hints in logger, datasets, and observers · `2026-09-11`
 - [**dbt-labs/dbt-utils #1114**](https://github.com/dbt-labs/dbt-utils/pull/1114) — Fix variable name typo in haversine\_distance documentation · `2026-09-01`
 - [**langchain-ai/langchain-google #1912**](https://github.com/langchain-ai/langchain-google/pull/1912) — docs: fix broken CONTRIBUTING.md link and stale branch references · `2026-08-27`
-- [**dbt-labs/dbt-jobs-as-code #216**](https://github.com/dbt-labs/dbt-jobs-as-code/pull/216) — Fix typos and scope CI permissions · `2026-08-25`
 
 </details>
 <!-- open-source ends -->
@@ -81,11 +81,11 @@ Small, public experiments where I explore agent interfaces, developer tooling, d
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity starts -->
-- Worked on a pull request in [**neuralmagic/vllm-vcr**](https://github.com/neuralmagic/vllm-vcr) · `2026-12-01`
-- Worked on a pull request in [**neuralmagic/trending\_benchmarks**](https://github.com/neuralmagic/trending_benchmarks) · `2026-12-01`
-- Worked on a pull request in [**neuralmagic/research**](https://github.com/neuralmagic/research) · `2026-12-01`
-- Worked on a pull request in [**neuralmagic/relay-testbed**](https://github.com/neuralmagic/relay-testbed) · `2026-12-01`
-- Created a repository, branch, or tag in [**arijitroy003/px0-agents**](https://github.com/arijitroy003/px0-agents) · `2026-12-01`
+- Created a repository, branch, or tag in [**arijitroy003/vllm-openshift-recipes**](https://github.com/arijitroy003/vllm-openshift-recipes) · `2026-12-01`
+- Created a repository, branch, or tag in [**arijitroy003/AutoFP8**](https://github.com/arijitroy003/AutoFP8) · `2026-12-01`
+- Created a repository, branch, or tag in [**arijitroy003/trending\_benchmarks**](https://github.com/arijitroy003/trending_benchmarks) · `2026-12-01`
+- Created a repository, branch, or tag in [**arijitroy003/relay-testbed**](https://github.com/arijitroy003/relay-testbed) · `2026-12-01`
+- Worked on a pull request in [**apache/superset**](https://github.com/apache/superset) · `2026-12-02`
 <!-- activity ends -->
 
 </details>
