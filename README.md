@@ -81,11 +81,11 @@ Small, public experiments where I explore agent interfaces, developer tooling, d
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity starts -->
+- Created a repository, branch, or tag in [**arijitroy003/superset**](https://github.com/arijitroy003/superset) · `2026-12-01`
 - Created a repository, branch, or tag in [**arijitroy003/vllm-openshift-recipes**](https://github.com/arijitroy003/vllm-openshift-recipes) · `2026-12-01`
 - Created a repository, branch, or tag in [**arijitroy003/AutoFP8**](https://github.com/arijitroy003/AutoFP8) · `2026-12-01`
 - Created a repository, branch, or tag in [**arijitroy003/trending\_benchmarks**](https://github.com/arijitroy003/trending_benchmarks) · `2026-12-01`
 - Created a repository, branch, or tag in [**arijitroy003/relay-testbed**](https://github.com/arijitroy003/relay-testbed) · `2026-12-01`
-- Worked on a pull request in [**apache/superset**](https://github.com/apache/superset) · `2026-12-02`
 <!-- activity ends -->
 
 </details>
